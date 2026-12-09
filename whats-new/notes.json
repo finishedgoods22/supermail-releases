@@ -1,6 +1,638 @@
 {
  "notes": [
   {
+   "name": "sent-keeps-replies-in-old-conversations",
+   "title": "Sent keeps replies to old conversations",
+   "text": "Reply in a conversation from months ago and it stays at the top of Sent. Before, it could show for a second and disappear.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "sent-keeps-replies-in-old-conversations.png"
+  },
+  {
+   "name": "type-930-for-a-time",
+   "title": "Type 930 to mean 9:30",
+   "text": "Type 930 in Remind Me and you get the next 9:30: this morning, or tonight once that has passed. On the Mac, Send Later too.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "type-930-for-a-time.png"
+  },
+  {
+   "name": "archive-all-big-sender",
+   "title": "Archive all no longer freezes on big senders",
+   "text": "Archive all on a sender with thousands of emails now runs in the background, counting them off, and one Z still puts them all back.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "archive-all-big-sender.png"
+  },
+  {
+   "name": "arrows-glide",
+   "title": "The arrow keys scroll emails smoothly",
+   "text": "Down and Up now glide through an open email instead of jumping, and keep gliding while you hold them, like Safari.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "arrows-glide.png"
+  },
+  {
+   "name": "archived-stays-archived-after-reminder-undo",
+   "title": "Archived emails stay archived after undoing a reminder",
+   "text": "Undo a reminder, then archive the email right away: it no longer pops back into your inbox a moment later.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "linux-drafts-kept",
+   "title": "Keep drafts when saving fails",
+   "text": "If your draft cannot be saved, quitting stops and tells you what to do. You can return to your draft.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "linux-drafts-kept.png"
+  },
+  {
+   "name": "scheduled-email-opened-says-so",
+   "title": "Opening a scheduled email says it's unscheduled",
+   "text": "Open a scheduled or waiting email from Drafts and Postal now says it won't send by itself, so it never quietly stays unsent.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "scheduled-email-opened-says-so.png"
+  },
+  {
+   "name": "send-cut-off-never-twice",
+   "title": "A send cut off never goes twice",
+   "text": "If Postal closes while an email is going out, sending the draft again never sends a second copy, and later changes stay.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "new-tab-by-words",
+   "title": "Make a tab for mail with certain words",
+   "text": "New Tab now offers \"Or mail that says certain words\", so one tab can catch sales pitches from any sender by what they say.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "new-tab-by-words.png"
+  },
+  {
+   "name": "remind-me-while-sending",
+   "title": "Remind me works while an email sends",
+   "text": "Press H on an email still sending in Sent, or in its open view. The reminder goes on once the email has sent.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "remind-me-while-sending.png"
+  },
+  {
+   "name": "fake-paypal-endings-warned",
+   "title": "Fake company addresses get the phishing warning",
+   "text": "Mail from look-alikes such as paypal.com.ai or chase.com-verify.net now shows the red warning instead of passing as the real company.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "fake-paypal-endings-warned.png"
+  },
+  {
+   "name": "search-short-month-names",
+   "title": "Search reads short month names",
+   "text": "Type \"before Mar\" or \"after Jan\" and search finds the dates you mean, like it already did for March and January.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "search-short-month-names.png"
+  },
+  {
+   "name": "drafts-sync-with-gmail",
+   "title": "Drafts follow you to Gmail and iPhone",
+   "text": "Drafts you start in Postal show in Gmail and on your other devices, and Gmail's show in Postal. Edits made in both places are kept.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "drafts-sync-with-gmail.png"
+  },
+  {
+   "name": "notifications-per-account",
+   "title": "Turn notifications off for one account",
+   "text": "With more than one account, Settings, Notifications lists each one. Turn one off and its new mail stays quiet, while the others still notify.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "notifications-per-account.png"
+  },
+  {
+   "name": "older-contacts",
+   "title": "To suggestions reach further back",
+   "text": "Typing a name in To now also finds people from your older sent mail, not only the last few months.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "send-later",
+   "title": "Send later",
+   "text": "Press \u2318\u21e7L in a draft, or touch and hold Send on iPhone, to pick when it goes. Postal must be open then to send it.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "send-later.png"
+  },
+  {
+   "name": "summaries-and-reply-ideas",
+   "title": "Summaries and reply ideas, written on your device",
+   "text": "A long conversation opens with a short summary and replies you can pick. Apple Intelligence writes them on your device, so no email leaves it.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "summaries-and-reply-ideas.png"
+  },
+  {
+   "name": "try-the-demo-on-mac",
+   "title": "Try Postal on a made-up inbox first",
+   "text": "Press Try the demo on the sign-in screen to look around a made-up inbox before you connect Gmail. Nothing is sent or saved.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "try-the-demo-on-mac.png"
+  },
+  {
+   "name": "gmail-labels-as-tabs",
+   "title": "Bring your Gmail labels over as tabs",
+   "text": "Setting up a Gmail account now offers its labels as tabs. Check the ones you want, and new mail Gmail labels lands in them.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "gmail-labels-as-tabs.png"
+  },
+  {
+   "name": "new-codes-in-inbox",
+   "title": "New sign-in codes always show in Inbox",
+   "text": "A code you just asked for shows in Inbox for 15 minutes, even when a tab like Codes files it away.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "new-codes-in-inbox.png"
+  },
+  {
+   "name": "account-menu-shows-open-account",
+   "title": "See which account you're in",
+   "text": "Click your account picture and the menu now says which address you're viewing, with a check beside it.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "account-menu-shows-open-account.png"
+  },
+  {
+   "name": "analytics-fits-small-window",
+   "title": "Analytics fits a small window with big text",
+   "text": "In a small window with large text, Analytics no longer runs off both sides. The sender you pick shows its buttons where its numbers were.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "analytics-fits-small-window.png"
+  },
+  {
+   "name": "shift-k-gives-back-selection",
+   "title": "Shift+K backs out of a selection",
+   "text": "After Shift-clicking a group of emails, Shift+K now unselects the last one. A nudge of the mouse no longer throws your selection off.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "shift-k-gives-back-selection.png"
+  },
+  {
+   "name": "done-spares-a-reply-you-havent-seen",
+   "title": "Done never archives a reply you haven't seen",
+   "text": "A reply that lands just as you mark an email done, read or starred now stays in your inbox, unread, instead of being archived unseen.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "reminders-spare-a-reply-you-havent-seen",
+   "title": "Reminders never hide a reply you haven't seen",
+   "text": "A reply that lands just as you set a reminder now stays in your inbox, instead of leaving with the conversation unseen.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "send-log-ready-email",
+   "title": "Send Log opens a ready email to Support",
+   "text": "Send Log now opens a new email to Support with your log attached and the subject filled in. Add a line and press Send.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "send-log-ready-email.png"
+  },
+  {
+   "name": "side-panel-stays-wide-window",
+   "title": "The side panel stays in a wide window",
+   "text": "An email from someone new opens with their name and address beside it whenever your window has room, instead of no panel at all.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "side-panel-stays-wide-window.png"
+  },
+  {
+   "name": "emails-stop-jumping-while-you-reply",
+   "title": "Emails stop jumping while you read or reply",
+   "text": "Emails with pictures or files no longer jump around when the conversation updates in the background while you read or reply.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "practice-round-steps",
+   "title": "Practice round steps are easy to spot",
+   "text": "Each practice step now shows big and bold along the bottom, names the right arrow key when you need it, and FYI no longer disappears.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "practice-round-steps.png"
+  },
+  {
+   "name": "search-keeps-your-tabs",
+   "title": "Search keeps your tabs and one search box",
+   "text": "After you search, your tabs stay across the top and your words stay in the search box. Click it or press / to change them.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "search-keeps-your-tabs.png"
+  },
+  {
+   "name": "search-person-anywhere",
+   "title": "Search suggests people anywhere you type them",
+   "text": "Type a name later in a search, like \"what is caro\", and search offers the person. \"Sullivan\" now finds O'Sullivan too.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "search-person-anywhere.png"
+  },
+  {
+   "name": "done-waits-out-hiccups",
+   "title": "Mark done no longer fails on a hiccup",
+   "text": "When the connection drops or your mail server stumbles, archiving and marking done wait and go through by themselves instead of failing.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "new-mail-opens-with-its-text",
+   "title": "New emails open with their text right away",
+   "text": "New mail now downloads whole before it shows in your inbox, so opening it never waits on Loading.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "open-pictures-in-drafts",
+   "title": "Click a draft's picture to see it big",
+   "text": "A picture you paste or drop into an email now opens big with one click, so you can check it before you send.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "open-pictures-in-drafts.png"
+  },
+  {
+   "name": "pages-for-everyone",
+   "title": "Packages, sign-in codes and money pages",
+   "text": "Postal now finds your packages, sign-in codes, returns, credits and tax forms in your mail, on your device.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "pages-for-everyone.png"
+  },
+  {
+   "name": "search-address-person",
+   "title": "Search a person's address plus a word",
+   "text": "Type someone's email address and a word, like \"feedback\". In the subject now lists their emails with that word in the subject, instead of none.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "search-address-person.png"
+  },
+  {
+   "name": "search-back",
+   "title": "Back returns to your search",
+   "text": "Open an email from the search box, press Back, and the same results, tab and place are waiting.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "search-back.png"
+  },
+  {
+   "name": "drag-people-between-fields",
+   "title": "Drag people between To, Cc and Bcc",
+   "text": "Drag anyone from one field to another to move them. On the Mac, \u2318C, \u2318X and \u2318V copy, cut and paste people too.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "drag-people-between-fields.png"
+  },
+  {
+   "name": "name-people-yourself",
+   "title": "Give people a name of your own",
+   "text": "Right-click or hold anyone in To or Cc and choose Rename. Postal uses that name from then on, whatever their emails call them.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "name-people-yourself.png"
+  },
+  {
+   "name": "copy-an-address-from-a-name",
+   "title": "Copy anyone's address from their name",
+   "text": "Right-click a name in an open email and choose Copy Address. Or open the names and click Copy beside any address.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "copy-an-address-from-a-name.png"
+  },
+  {
+   "name": "emails-open-without-loading-wait",
+   "title": "Emails open without the long Loading wait",
+   "text": "Coming back to Postal, a new email's text shows right away instead of sitting on Loading. Replies you send keep their text too.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "first-run-tabs-and-settings",
+   "title": "Setup now covers tabs and key settings",
+   "text": "The first run now shows Postal Tabs and FYI in practice, and sets notifications and Undo Send. Superhuman users get a shorter round.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "first-run-tabs-and-settings.png"
+  },
+  {
+   "name": "greeting-names",
+   "title": "Greet people by the name they go by",
+   "text": "Right-click someone in To and pick Greeting name. Save Joe, and every draft to Joseph opens \"Hey Joe\" instead.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "greeting-names.png"
+  },
+  {
+   "name": "subject-tab-numbers-with-dots",
+   "title": "In the subject finds numbers like 8.12",
+   "text": "Searching a subject with a number like 8.12 or 5,000 now finds it in all your mail, not only what's saved on your Mac.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "updates-install-while-away",
+   "title": "Updates install while you're away",
+   "text": "A downloaded update now installs itself and reopens Postal once nobody has used the Mac for half an hour.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "wide-spreadsheets-stay-readable",
+   "title": "Emails with wide spreadsheets stay readable",
+   "text": "A wide spreadsheet or screenshot no longer shrinks the whole email. The words stay full size, and a wide table scrolls sideways on its own.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "wide-spreadsheets-stay-readable.png"
+  },
+  {
+   "name": "unconfirmed-sends-checked-again",
+   "title": "An unconfirmed send is checked again",
+   "text": "When Postal can't confirm an email sent, it keeps checking Sent and clears the warning by itself. Sending that draft again never sends it twice.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "unconfirmed-sends-checked-again.png"
+  },
+  {
+   "name": "big-pictures-wait",
+   "title": "A failing picture no longer uses up Gmail",
+   "text": "A picture in an email that won't download now waits before trying again, instead of on every check, so Gmail doesn't lock the account.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "change-a-tab",
+   "title": "Change a tab without starting over",
+   "text": "Right-click a tab and choose Change Tab to rename it or add more mail to it. Mail already in it stays.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "change-a-tab.png"
+  },
+  {
+   "name": "coach-bar",
+   "title": "A few tips while you start",
+   "text": "After the practice round, a bar under your inbox ticks off E, H and R as you use them, then offers the full tutorial.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "coach-bar.png"
+  },
+  {
+   "name": "dates-one-way",
+   "title": "Dates read the same everywhere",
+   "text": "Every date is written like 11/7/26, in the inbox, an open email and reminders. In the search box, each result is one line.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "dates-one-way.png"
+  },
+  {
+   "name": "gmail-holding-off",
+   "title": "Postal says when Gmail is limiting an account",
+   "text": "When Gmail holds an account off, Postal stops asking until it may and says so at the top, instead of quietly showing old mail.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "gmail-holding-off.png"
+  },
+  {
+   "name": "gmail-speed-limit",
+   "title": "Postal stays under Gmail's speed limit",
+   "text": "Postal now counts what Gmail charges and shares its limit between your Mac and iPhone, so an account no longer gets shut out.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "learn-how-more",
+   "title": "More to learn, and the tutorial remembers",
+   "text": "Learn How now covers finding any email and coming back to one later, from the side menu too. The tutorial picks up where you stopped.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "learn-how-more.png"
+  },
+  {
+   "name": "link-warning-reads-the-screen",
+   "title": "Link warnings see what you see",
+   "text": "Before opening a link, Postal now checks the words actually showing on it. Hidden text can no longer hide a link that goes somewhere else.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "link-warning-reads-the-screen.png"
+  },
+  {
+   "name": "menu-count-matches-tab",
+   "title": "The menu's Inbox count matches its tab",
+   "text": "The side menu's Inbox number is the same as the Inbox tab's. Attachment cards have more room for a file's name.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "menu-count-matches-tab.png"
+  },
+  {
+   "name": "question-mark-keys",
+   "title": "Press ? to see the keys",
+   "text": "Press ? for the keys that work where you are, in your inbox or in an email. Any key puts it away.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "question-mark-keys.png"
+  },
+  {
+   "name": "recipient-address-hover",
+   "title": "Hover any name to see its address",
+   "text": "In an open email, hovering a name after \"to\" now shows that person's address, not the sender's.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "recipient-address-hover.png"
+  },
+  {
+   "name": "selection-bar-does-more",
+   "title": "Trash, read, label or remind several at once",
+   "text": "The bar under selected emails has Trash, Mark read, Label and Remind beside Archive. After Send, the popup counts down instead of saying sent.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "selection-bar-does-more.png"
+  },
+  {
+   "name": "sent-check-finds-it-sooner",
+   "title": "Fewer false \"couldn't confirm\" warnings after Send",
+   "text": "When Gmail's answer to a send gets lost, Postal now finds the email in Sent right away instead of warning it may not have gone.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "big-text-reply-bar",
+   "title": "Big text sizes fit the reply bar",
+   "text": "At the largest Mac text sizes, Attach and Send no longer break apart letter by letter. On iPhone, an open email follows your Text Size.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "big-text-reply-bar.png"
+  },
+  {
+   "name": "forward-tab-next-field",
+   "title": "Tab in a forward reaches the next field",
+   "text": "Tab in a forward's To now moves down to Subject and the message, and names show up as you type without a wait.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "forward-tab-next-field.png"
+  },
+  {
+   "name": "link-check-number-codes",
+   "title": "One more link disguise is caught",
+   "text": "A link whose words hide a dot in an unusual way is now warned about when it goes somewhere else.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "new-tab-plus",
+   "title": "Add a tab right from the tab bar",
+   "text": "A + after your tabs makes a new one, and people new to the app get one line on what FYI holds.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "new-tab-plus.png"
+  },
+  {
+   "name": "open-email-five-buttons",
+   "title": "Fewer buttons above an open email",
+   "text": "Five buttons show above an email, the rest sit by name under More. Cmd+\\ hides the side panel, and it steps aside when empty.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "open-email-five-buttons.png"
+  },
+  {
+   "name": "pasted-addresses-split",
+   "title": "Pasted addresses and typed dates read right",
+   "text": "Several addresses pasted with spaces become one chip each. Reminders and search now read \"in 2 hours\", \"noon\", \"before November\" and \"3 days ago\".",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "pasted-addresses-split.png"
+  },
+  {
+   "name": "postal-tabs-new-tab",
+   "title": "Postal Tabs, and a quicker New Tab",
+   "text": "Tabs now have one name, Postal Tabs. New Tab asks one thing, whose mail goes there, and says what it will do first.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "postal-tabs-new-tab.png"
+  },
+  {
+   "name": "practice-round",
+   "title": "A one-minute practice round",
+   "text": "After your first sign-in, five practice emails teach E, H and Z, then how to clear lots at once: search, \u2318A, E.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "practice-round.png"
+  },
+  {
+   "name": "search-accented-words",
+   "title": "Search finds accented words in more emails",
+   "text": "Some emails spell accents and curly quotes in a hidden way. Searching caf\u00e9 or M\u00fcnchen now finds them too.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
+   "name": "send-closes-at-once",
+   "title": "Sending a reply answers at once",
+   "text": "Press Cmd+Enter and the draft closes right away, even on a big mailbox. Undo still works as before.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "send-closes-at-once.png"
+  },
+  {
+   "name": "send-on-the-right",
+   "title": "Send sits on the right in every draft",
+   "text": "Replies and new messages share one row of buttons: Attach and formatting on the left, Close and Send on the right, each with its key.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "send-on-the-right.png"
+  },
+  {
+   "name": "welcome-first-run",
+   "title": "A quick welcome after you sign in",
+   "text": "Three short screens after your first sign-in: where you're coming from, buttons or keys only, and your colors. Help \u2192 Welcome shows them again.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "welcome-first-run.png"
+  },
+  {
+   "name": "drag-emails-onto-tabs",
+   "title": "Drag emails onto tabs to file them",
+   "text": "Drop an email on a label's tab, even an empty one, to put it there. L now finds a label by its tab's name too.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "drag-emails-onto-tabs.png"
+  },
+  {
+   "name": "open-sending-email",
+   "title": "Open an email while it's still sending",
+   "text": "Click an email marked Sending in Sent to read it. Before it goes, you can edit it or cancel the send.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "open-sending-email.png"
+  },
+  {
+   "name": "outlook-curly-quotes",
+   "title": "Outlook emails no longer show garbled characters",
+   "text": "Apostrophes and quotes in emails from Outlook used to show as \"\u00e2\u20ac\u2122\". They read right now, and so do your replies quoting them.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "outlook-curly-quotes.png"
+  },
+  {
+   "name": "spreadsheet-previews-and-faster-downloads",
+   "title": "Spreadsheet previews and faster attachment downloads",
+   "text": "Excel and CSV attachments now show the top of their sheet. Downloads start right away, and pressing again no longer saves extra copies.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "spreadsheet-previews-and-faster-downloads.png"
+  },
+  {
+   "name": "subject-spacing",
+   "title": "Subjects no longer break apart",
+   "text": "A subject stuffed with extra spaces or tabs, a spam trick, now shows with one space between words, as Gmail shows it.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "subject-spacing.png"
+  },
+  {
+   "name": "ask-before-pictures-follows-you",
+   "title": "Ask before loading pictures follows you",
+   "text": "Turn it on once and your other Macs and iPhone ask too, as long as each one is signed in to iCloud.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": "ask-before-pictures-follows-you.png"
+  },
+  {
+   "name": "bug-scan-crash-fixes",
+   "title": "Two crashes fixed, and safer forwards",
+   "text": "On the Mac, a tenth account or acting on a whole big search no longer crashes. Forwards can't carry a sender's hidden picture.",
+   "version": "0.2.4869",
+   "date": "12/8/26",
+   "picture": null
+  },
+  {
    "name": "pasted-subjects-find-the-email",
    "title": "Pasting a subject finds the email",
    "text": "Words with a dash, an & or \"Re:\" in them now find saved mail as you type, instead of an empty list.",
